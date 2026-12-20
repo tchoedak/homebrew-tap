@@ -1,25 +1,25 @@
 class Dizzi < Formula
   desc "The dizzi command, including its daemon (`dizzi daemon`)"
   homepage "https://github.com/tchoedak/dizzi"
-  version "0.0.15"
+  version "0.0.16"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/tchoedak/dizzi/releases/download/v0.0.15/dizzi-aarch64-apple-darwin.tar.gz"
-      sha256 "10dc671a6b24ccee5c8875eeb0ffabb868700e5d13a328306f3c133f4f734f04"
+      url "https://github.com/tchoedak/dizzi/releases/download/v0.0.16/dizzi-aarch64-apple-darwin.tar.gz"
+      sha256 "2e022f8b3510fe9e00dd4ba298151ae1817fc4ff9fda4ee0bbc8ffc02d490750"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/tchoedak/dizzi/releases/download/v0.0.15/dizzi-x86_64-apple-darwin.tar.gz"
-      sha256 "5b0cc09e11cdb21df8dc0d13b1301088eab32ea19b883f25d3cb875fe6511b4d"
+      url "https://github.com/tchoedak/dizzi/releases/download/v0.0.16/dizzi-x86_64-apple-darwin.tar.gz"
+      sha256 "2e4bd80fe9129128e5fdb09686eaeea0e90382f2eb29de3e76d15c35798003e0"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/tchoedak/dizzi/releases/download/v0.0.15/dizzi-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "baf1fd4a81c8976fb49c0d06993ec4cc980c1b34945abd5a391ee5b1ce0358ff"
+      url "https://github.com/tchoedak/dizzi/releases/download/v0.0.16/dizzi-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "2bc85f5993d3a2368925f71be48970de9d6757a46830c882e0d4b4b19818a0ae"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/tchoedak/dizzi/releases/download/v0.0.15/dizzi-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "1e4368f5628b07d3b5baee55f0e00d5d418dd2ed9c2520e9ea31beead4f45a22"
+      url "https://github.com/tchoedak/dizzi/releases/download/v0.0.16/dizzi-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "b41225bcf202ca2725528a6144a3fbd5f08beeb710a0dee55f907cc5301a080b"
     end
   end
   license "Apache-2.0"
